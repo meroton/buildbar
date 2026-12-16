@@ -27,3 +27,5 @@ go.work
 MODULE.bazel.lock
 
 /target/
+
+.user.bazelrc
